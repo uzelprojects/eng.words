@@ -9,8 +9,8 @@
 | Veri | Amaç | Hukuki sebep (md. 5/2) |
 |---|---|---|
 | Kimlik ve iletişim: ad, e-posta, profil fotoğrafı bağlantısı | Hesap açma ve giriş | Sözleşmenin kurulması ve ifası (c) |
-| Kullanım: öğrenme ilerlemesi, arama ve tekrar tarihleri | Hizmetin sunulması, cihazlar arası eşitleme | Sözleşmenin ifası (c) |
-| İşlem: kısıtsız kullanım hakkı, kupon kayıtları, onay kayıtları | Hakkın tanınması, ispat | Sözleşmenin ifası (c), hukuki yükümlülük (ç), bir hakkın tesisi ve korunması (e) |
+| Kullanım: öğrenme ilerlemesi, son aramalar, arama ve tekrar tarihleri | Hizmetin sunulması, cihazlar arası eşitleme | Sözleşmenin ifası (c) |
+| İşlem: kısıtsız kullanım hakkı, onay kayıtları | Hakkın tanınması, ispat | Sözleşmenin ifası (c), hukuki yükümlülük (ç), bir hakkın tesisi ve korunması (e) |
 | Sözlükte bulunamayan arama metni (kullanıcı kimliği olmadan) | Otomatik çeviri, sözlüğün geliştirilmesi | Sözleşmenin ifası (c), meşru menfaat (f) |
 | İşlem güvenliği: IP, cihaz bilgisi, oturum kayıtları | Güvenlik | Meşru menfaat (f), hukuki yükümlülük (ç) |
 
@@ -18,7 +18,7 @@
 Veriler; uygulama, Google/Apple ile giriş ve sunucu kayıtları aracılığıyla elektronik ortamda toplanır.
 
 ## Aktarım
-Veriler, belirtilen amaçlarla barındırma ve giriş hizmeti sağlayıcılarına (Supabase, Google, Apple), otomatik çeviri için yalnız arama metniyle Translated S.r.l.'ye (MyMemory), yasal hâllerde yetkili kurumlara aktarılır. Sunucular Avustralya'da (Sidney) bulunduğundan ve bu sağlayıcılar yurt dışında olduğundan verileriniz yurt dışına aktarılır; bu aktarım Kanun'un 9. maddesine tabidir.
+Veriler, belirtilen amaçlarla barındırma ve giriş hizmeti sağlayıcılarına (Supabase, Google, Apple), otomatik çeviri için yalnız arama metniyle Translated S.r.l.'ye (MyMemory), yasal hâllerde yetkili kurumlara aktarılır. Sunucular Almanya'da (Frankfurt) bulunduğundan ve bu sağlayıcılar yurt dışında olduğundan verileriniz yurt dışına aktarılır; bu aktarım Kanun'un 9. maddesine tabidir.
 
 ## Haklarınız (md. 11)
 Verinizin işlenip işlenmediğini öğrenme, bilgi isteme, amacına uygun kullanılıp kullanılmadığını öğrenme, aktarıldığı üçüncü kişileri bilme, düzeltilmesini, silinmesini veya yok edilmesini isteme, bu işlemlerin aktarılan kişilere bildirilmesini isteme, yalnız otomatik analizle aleyhinize çıkan sonuca itiraz etme ve kanuna aykırı işleme nedeniyle zararınızın giderilmesini isteme hakkınız vardır.

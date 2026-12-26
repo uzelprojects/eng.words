@@ -23,7 +23,7 @@ eng.words, İngilizce–Türkçe sözlük ve kelime çalışma uygulamasıdır. 
 - Uygulamada şu an satış yoktur. Satış sözleşmesi, satış açılmadan önce yayımlanır ve satın almadan önce onayınıza sunulur.
 
 ## 5. Kullanım kuralları
-Şunlar yasaktır: sözlüğü toplu olarak kopyalamak, dağıtmak veya satmak; uygulamanın güvenliğini aşmaya çalışmak; kupon veya hesap sistemini kötüye kullanmak; hizmeti hukuka aykırı amaçla kullanmak; arama kutusuna başkasına ait kişisel bilgi veya gizli bilgi yazmak. Yasanın izin verdiği haklar saklıdır.
+Şunlar yasaktır: sözlüğü toplu olarak kopyalamak, dağıtmak veya satmak; uygulamanın güvenliğini aşmaya çalışmak; hesap sistemini kötüye kullanmak; hizmeti hukuka aykırı amaçla kullanmak; arama kutusuna başkasına ait kişisel bilgi veya gizli bilgi yazmak. Yasanın izin verdiği haklar saklıdır.
 
 ## 6. Fikrî haklar
 Uygulama, tasarımı ve sözlük içeriği üzerindeki haklar Emirhan ÜZEL'e veya hak sahiplerine aittir. Size kişisel ve ticari olmayan kullanım hakkı verilir.
