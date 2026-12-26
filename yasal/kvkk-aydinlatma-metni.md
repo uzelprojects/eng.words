@@ -18,7 +18,7 @@
 Veriler; uygulama, Google/Apple ile giriş ve sunucu kayıtları aracılığıyla elektronik ortamda toplanır.
 
 ## Aktarım
-Veriler, belirtilen amaçlarla barındırma ve giriş hizmeti sağlayıcılarına (Supabase, Google, Apple), otomatik çeviri için yalnız arama metniyle Translated S.r.l.'ye (MyMemory), yasal hâllerde yetkili kurumlara aktarılır. Sunucular Almanya'da (Frankfurt) bulunduğundan ve bu sağlayıcılar yurt dışında olduğundan verileriniz yurt dışına aktarılır; bu aktarım Kanun'un 9. maddesine tabidir.
+Veriler, belirtilen amaçlarla barındırma, yedekleme ve giriş hizmeti sağlayıcılarına (Supabase, Google, Apple), otomatik çeviri için yalnız arama metniyle Translated S.r.l.'ye (MyMemory), yasal hâllerde yetkili kurumlara aktarılır. Sunucular Almanya'da (Frankfurt) bulunduğundan ve bu sağlayıcılar yurt dışında olduğundan verileriniz yurt dışına aktarılır; bu aktarım Kanun'un 9. maddesine tabidir.
 
 ## Haklarınız (md. 11)
 Verinizin işlenip işlenmediğini öğrenme, bilgi isteme, amacına uygun kullanılıp kullanılmadığını öğrenme, aktarıldığı üçüncü kişileri bilme, düzeltilmesini, silinmesini veya yok edilmesini isteme, bu işlemlerin aktarılan kişilere bildirilmesini isteme, yalnız otomatik analizle aleyhinize çıkan sonuca itiraz etme ve kanuna aykırı işleme nedeniyle zararınızın giderilmesini isteme hakkınız vardır.

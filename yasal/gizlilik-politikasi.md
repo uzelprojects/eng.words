@@ -23,7 +23,7 @@ Yalnız sesli aramayı siz başlattığınızda kullanılır. Ses, telefonunuzun
 
 ## Kimlerle paylaşılır?
 - **Supabase:** veritabanı, giriş ve sunucu işlemleri. Sunucu bölgesi: Almanya (Frankfurt).
-- **Google / Apple:** giriş; satış açılırsa mağaza ödemesi.
+- **Google / Apple:** giriş; satış açılırsa mağaza ödemesi. Sunucu yedekleri Google Drive'da saklanabilir.
 - **Çeviri servisi (Translated S.r.l. – MyMemory):** yalnız sözlükte bulunamayan arama metni. Ayrıntısı aşağıda.
 - Yasal zorunluluk hâlinde yetkili kurumlar.
 
@@ -40,7 +40,7 @@ Koşulları: [MyMemory](https://mymemory.translated.net/terms-and-conditions)
 Uygulamada şu an satış yoktur. Satış açılırsa ödeme mağazada yapılır; kart bilgilerinizi görmeyiz ve saklamayız.
 
 ## Ne kadar saklanır?
-Hesap ve ilerleme verileri hesabınız açık olduğu sürece saklanır, hesabı sildiğinizde silinir. Düzenli otomatik sunucu yedeği tutulmaz. Yasanın saklanmasını zorunlu kıldığı satış kayıtları yasal süre boyunca tutulur.
+Hesap ve ilerleme verileri hesabınız açık olduğu sürece saklanır, hesabı sildiğinizde silinir. Veri kaybına karşı düzenli aralıklarla sunucu yedeği alınır; hesabınızı sildiğinizde verileriniz bu yedeklerden de en geç 60 gün içinde çıkar. Yasanın saklanmasını zorunlu kıldığı satış kayıtları yasal süre boyunca tutulur.
 
 ## Haklarınız
 Verilerinize erişme, düzeltme ve sildirme dahil haklarınız [KVKK Aydınlatma Metni](kvkk-aydinlatma-metni.md)'nde yazılıdır. Silme adımları: [Hesap ve Veri Silme](hesap-silme.md).
