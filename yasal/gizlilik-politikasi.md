@@ -1,0 +1,50 @@
+# Gizlilik Politikası
+
+> Sürüm: 2026-12-26 · Yürürlük: 26 Aralık 2026
+
+eng.words uygulamasını Emirhan ÜZEL sunar. Verilerinizi satmayız, uygulamada reklam göstermeyiz.
+
+## Hangi verileri, neden kullanıyoruz?
+
+| Veri | Amaç |
+|---|---|
+| Ad, e-posta, profil fotoğrafı bağlantısı (Google/Apple'dan) | Giriş yapmanız ve hesabınızın tanınması |
+| Bilinen kelimeler, doğru cevap ve deneme sayıları, arama sayısı, son arama ve son tekrar tarihleri | İlerlemenizi saklamak, cihazlarınız arasında eşitlemek, tekrar araçlarını çalıştırmak |
+| Kısıtsız kullanım hakkı, kupon kullanımı ve kupon denemeleri | Satın alınan hakkı tanımak, kötüye kullanımı önlemek |
+| Onayladığınız metnin sürümü ve onay zamanı | Onayı kanıtlamak |
+| Sözlükte bulunamayan aramalar ve kelime raporları | Sözlüğü geliştirmek. Bu kayıtlarda kullanıcı kimliği tutulmaz; arama kutusuna kişisel bilgi yazmayınız. |
+| Oturum ve sunucu kayıtları (IP adresi, cihaz/tarayıcı bilgisi, zaman) | Güvenlik ve hata giderme |
+
+Son aramalarınız, sözlük ve ilerlemenizin bir kopyası telefonunuzda da saklanır.
+
+## Mikrofon
+Yalnız sesli aramayı siz başlattığınızda kullanılır. Ses, telefonunuzun konuşma tanıma hizmetince (ör. Google veya Apple) yazıya çevrilir; biz ses kaydı almayız ve saklamayız.
+
+## Kimlerle paylaşılır?
+- **Supabase:** veritabanı, giriş ve sunucu işlemleri. Sunucu bölgesi: Avustralya (Sidney).
+- **Google / Apple:** giriş; satış açılırsa mağaza ödemesi.
+- **Çeviri servisi (Translated S.r.l. – MyMemory):** yalnız sözlükte bulunamayan arama metni. Ayrıntısı aşağıda.
+- Yasal zorunluluk hâlinde yetkili kurumlar.
+
+## Otomatik çeviri
+Aradığınız kelime sözlükte yoksa, yazdığınız metin (en fazla 60 karakter) çevrilmek üzere sunucumuzdan MyMemory çeviri servisine gönderilir.
+
+- Adınız, e-postanız, kullanıcı kimliğiniz ve IP adresiniz bu servise **gönderilmez**.
+- MyMemory gönderilen metni uzun süreli saklayabilir, hizmetlerini geliştirmek için kullanabilir ve iş ortaklarına kullandırabilir.
+- Aranan metin, sözlüğe eklenecek kelimeleri belirlemek üzere bizde kullanıcı kimliği olmadan saklanır.
+- **Arama kutusuna ad, telefon, e-posta, şifre gibi kişisel veya gizli bilgi yazmayınız.**
+
+Koşulları: [MyMemory](https://mymemory.translated.net/terms-and-conditions)
+
+Uygulamada şu an satış yoktur. Satış açılırsa ödeme mağazada yapılır; kart bilgilerinizi görmeyiz ve saklamayız.
+
+## Ne kadar saklanır?
+Hesap ve ilerleme verileri hesabınız açık olduğu sürece saklanır, hesabı sildiğinizde silinir. Düzenli otomatik sunucu yedeği tutulmaz. Yasanın saklanmasını zorunlu kıldığı satış kayıtları yasal süre boyunca tutulur.
+
+## Haklarınız
+Verilerinize erişme, düzeltme ve sildirme dahil haklarınız [KVKK Aydınlatma Metni](kvkk-aydinlatma-metni.md)'nde yazılıdır. Silme adımları: [Hesap ve Veri Silme](hesap-silme.md).
+
+## Çocuklar
+18 yaşından küçükler uygulamayı veli veya vasi izniyle kullanmalıdır. İzinsiz açılmış bir hesap bildirilirse sileriz.
+
+**İletişim:** uzel.emirhan@gmail.com
