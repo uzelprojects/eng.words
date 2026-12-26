@@ -40,4 +40,4 @@ Yasadan doğan tüketici haklarınız saklıdır. Bu koşullardaki hiçbir hük�
 ## 10. Hukuk ve başvuru
 Türk hukuku uygulanır. Tüketiciler, yasal parasal sınırlara göre yerleşim yerlerindeki veya işlemin yapıldığı yerdeki tüketici hakem heyetine ya da tüketici mahkemesine başvurabilir.
 
-**İletişim:** uzel.emirhan@gmail.com
+**İletişim:** uzelprojects@gmail.com

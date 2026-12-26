@@ -8,7 +8,7 @@
 ## Uygulamayı kullanamıyorsanız
 Telefonunuz yanınızda değilse ya da uygulamaya giremiyorsanız hesabınızı sizin yerinize biz sileriz:
 
-1. eng.words'e giriş yaparken kullandığınız Google veya Apple hesabının e-posta adresinden uzel.emirhan@gmail.com adresine yazın. Hesabın size ait olduğunu bu adresten anlarız.
+1. eng.words'e giriş yaparken kullandığınız Google veya Apple hesabının e-posta adresinden uzelprojects@gmail.com adresine yazın. Hesabın size ait olduğunu bu adresten anlarız.
 2. Konuya "Hesabımı sil" yazın.
 
 Hesabınızı en geç 30 gün içinde siler ve size yanıt veririz.

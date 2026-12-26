@@ -2,7 +2,7 @@
 
 > Sürüm: 2026-12-26 · 6698 sayılı Kanun'un 10. maddesi uyarınca hazırlanmıştır. Bu metin bilgilendirme içindir; açık rıza metni değildir.
 
-**Veri sorumlusu:** Emirhan ÜZEL, uzel.emirhan@gmail.com
+**Veri sorumlusu:** Emirhan ÜZEL, uzelprojects@gmail.com
 
 ## İşlenen veriler, amaçlar ve hukuki sebepler
 
@@ -23,4 +23,4 @@ Veriler, belirtilen amaçlarla barındırma, yedekleme ve giriş hizmeti sağlay
 ## Haklarınız (md. 11)
 Verinizin işlenip işlenmediğini öğrenme, bilgi isteme, amacına uygun kullanılıp kullanılmadığını öğrenme, aktarıldığı üçüncü kişileri bilme, düzeltilmesini, silinmesini veya yok edilmesini isteme, bu işlemlerin aktarılan kişilere bildirilmesini isteme, yalnız otomatik analizle aleyhinize çıkan sonuca itiraz etme ve kanuna aykırı işleme nedeniyle zararınızın giderilmesini isteme hakkınız vardır.
 
-Başvurunuzu uzel.emirhan@gmail.com adresine, uygulamada kayıtlı e-postanızdan gönderebilirsiniz. En geç 30 gün içinde yanıtlanır. Yanıt yetersizse Kişisel Verileri Koruma Kurulu'na şikâyet edebilirsiniz.
+Başvurunuzu uzelprojects@gmail.com adresine, uygulamada kayıtlı e-postanızdan gönderebilirsiniz. En geç 30 gün içinde yanıtlanır. Yanıt yetersizse Kişisel Verileri Koruma Kurulu'na şikâyet edebilirsiniz.

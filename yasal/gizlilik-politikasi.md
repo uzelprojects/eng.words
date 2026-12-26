@@ -48,4 +48,4 @@ Verilerinize erişme, düzeltme ve sildirme dahil haklarınız [KVKK Aydınlatma
 ## Çocuklar
 18 yaşından küçükler uygulamayı veli veya vasi izniyle kullanmalıdır. İzinsiz açılmış bir hesap bildirilirse sileriz.
 
-**İletişim:** uzel.emirhan@gmail.com
+**İletişim:** uzelprojects@gmail.com
