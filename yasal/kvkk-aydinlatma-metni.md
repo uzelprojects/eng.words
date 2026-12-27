@@ -1,6 +1,6 @@
 # KVKK Aydınlatma Metni
 
-> Sürüm: 2026-12-26 · 6698 sayılı Kanun'un 10. maddesi uyarınca hazırlanmıştır. Bu metin bilgilendirme içindir; açık rıza metni değildir.
+> Sürüm: 2026-12-28 · 6698 sayılı Kanun'un 10. maddesi uyarınca hazırlanmıştır. Bu metin bilgilendirme içindir; açık rıza metni değildir.
 
 **Veri sorumlusu:** Emirhan ÜZEL, uzelprojects@gmail.com
 
@@ -8,17 +8,20 @@
 
 | Veri | Amaç | Hukuki sebep (md. 5/2) |
 |---|---|---|
-| Kimlik ve iletişim: ad, e-posta, profil fotoğrafı bağlantısı | Hesap açma ve giriş | Sözleşmenin kurulması ve ifası (c) |
+| Kimlik ve iletişim: ad, e-posta, Google hesap numarası | Hesap açma ve giriş | Sözleşmenin kurulması ve ifası (c) |
 | Kullanım: öğrenme ilerlemesi, son aramalar, arama ve tekrar tarihleri | Hizmetin sunulması, cihazlar arası eşitleme | Sözleşmenin ifası (c) |
 | İşlem: kısıtsız kullanım hakkı, onay kayıtları | Hakkın tanınması, ispat | Sözleşmenin ifası (c), hukuki yükümlülük (ç), bir hakkın tesisi ve korunması (e) |
 | Sözlükte bulunamayan arama metni (kullanıcı kimliği olmadan) | Otomatik çeviri, sözlüğün geliştirilmesi | Sözleşmenin ifası (c), meşru menfaat (f) |
 | İşlem güvenliği: IP, cihaz bilgisi, oturum kayıtları | Güvenlik | Meşru menfaat (f), hukuki yükümlülük (ç) |
 
 ## Toplama yöntemi
-Veriler; uygulama, Google/Apple ile giriş ve sunucu kayıtları aracılığıyla elektronik ortamda toplanır.
+Veriler; uygulama, Google ile giriş ve sunucu kayıtları aracılığıyla elektronik ortamda toplanır.
 
 ## Aktarım
-Veriler, belirtilen amaçlarla barındırma, yedekleme ve giriş hizmeti sağlayıcılarına (Supabase, Google, Apple), otomatik çeviri için yalnız arama metniyle Translated S.r.l.'ye (MyMemory), yasal hâllerde yetkili kurumlara aktarılır. Sunucular Almanya'da (Frankfurt) bulunduğundan ve bu sağlayıcılar yurt dışında olduğundan verileriniz yurt dışına aktarılır; bu aktarım Kanun'un 9. maddesine tabidir.
+Verileriniz Türkiye'de saklanır. Barındırma ve yedekleme amacıyla, veri işleyen sıfatıyla Veridyen Bilişim Teknolojileri Sanayi ve Ticaret Limited Şirketi'ne ve onun İstanbul'daki veri merkezi sağlayıcısına (Mars Veri Merkezi); yasal hâllerde yetkili kurumlara aktarılır.
+
+- **Google ile giriş:** Giriş işlemini Google kendi koşullarıyla yürütür. Kimlik ve iletişim bilgilerinizi Google'dan alırız; ilerlemenizi ve aramalarınızı Google'a göndermeyiz.
+- **Otomatik çeviri:** Sözlükte bulunmayan arama metni, yurt dışındaki MyMemory (Translated S.r.l.) hizmetine kim olduğunuz belirtilmeden sunucumuzdan gönderilir. Bu nedenle arama kutusuna kişisel bilgi yazmayınız.
 
 ## Haklarınız (md. 11)
 Verinizin işlenip işlenmediğini öğrenme, bilgi isteme, amacına uygun kullanılıp kullanılmadığını öğrenme, aktarıldığı üçüncü kişileri bilme, düzeltilmesini, silinmesini veya yok edilmesini isteme, bu işlemlerin aktarılan kişilere bildirilmesini isteme, yalnız otomatik analizle aleyhinize çıkan sonuca itiraz etme ve kanuna aykırı işleme nedeniyle zararınızın giderilmesini isteme hakkınız vardır.
