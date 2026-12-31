@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-> Sürüm: 2026-12-28 · Yürürlük: 28 Aralık 2026
+> Sürüm: 2026-12-31 · Yürürlük: 31 Aralık 2026
 
 eng.words uygulamasını Emirhan ÜZEL sunar. Verilerinizi satmayız, uygulamada reklam göstermeyiz.
 
@@ -8,7 +8,7 @@ eng.words uygulamasını Emirhan ÜZEL sunar. Verilerinizi satmayız, uygulamada
 
 | Veri | Amaç |
 |---|---|
-| Ad, e-posta ve Google hesap numarası (Google'dan) | Giriş yapmanız ve hesabınızın tanınması |
+| Ad, e-posta ve hesap numarası (Android'de Google'dan, iPhone'da Apple'dan) | Giriş yapmanız ve hesabınızın tanınması |
 | Bilinen kelimeler, doğru cevap ve deneme sayıları, arama sayısı, son arama ve son tekrar tarihleri | İlerlemenizi saklamak, cihazlarınız arasında eşitlemek, tekrar araçlarını çalıştırmak |
 | Arama kutusuna yazdığınız son 20 arama | Son aramalarınızı bütün cihazlarınızda göstermek. "Temizle"ye dokununca silinir. |
 | Kısıtsız kullanım hakkı | Satın alınan hakkı tanımak |
@@ -16,14 +16,15 @@ eng.words uygulamasını Emirhan ÜZEL sunar. Verilerinizi satmayız, uygulamada
 | Sözlükte bulunamayan aramalar ve kelime raporları | Sözlüğü geliştirmek. Bu kayıtlarda kullanıcı kimliği tutulmaz; arama kutusuna kişisel bilgi yazmayınız. |
 | Oturum ve sunucu kayıtları (IP adresi, cihaz/tarayıcı bilgisi, zaman) | Güvenlik ve hata giderme |
 
-Sözlük, ilerlemenizin ve son aramalarınızın bir kopyası, Kelime Testi'ndeki son 100 cevabınız ve uygulama tercihleriniz telefonunuzda saklanır. Profil fotoğrafınızın bağlantısı yalnız telefonunuzda durur, sunucuya kaydedilmez. Telefonunuzda yedekleme açıksa Android bunları Google hesabınızdaki yedeğe ekleyebilir; bu yedeği telefonunuzun ayarlarından siz yönetirsiniz.
+Sözlük, ilerlemenizin ve son aramalarınızın bir kopyası, Kelime Testi'ndeki son 100 cevabınız ve uygulama tercihleriniz telefonunuzda saklanır. Profil fotoğrafınızın bağlantısı yalnız telefonunuzda durur, sunucuya kaydedilmez. Telefonunuzda yedekleme açıksa bunlar Android'de Google hesabınızdaki, iPhone'da iCloud'daki yedeğinize eklenebilir; bu yedeği telefonunuzun ayarlarından siz yönetirsiniz.
 
 ## Mikrofon
 Yalnız sesli aramayı siz başlattığınızda kullanılır. Ses, telefonunuzun konuşma tanıma hizmetince (ör. Google veya Apple) yazıya çevrilir; biz ses kaydı almayız ve saklamayız.
 
 ## Kimlerle paylaşılır?
 - **Barındırma:** Verileriniz Türkiye'de, Veridyen Bilişim Teknolojileri Sanayi ve Ticaret Limited Şirketi'nin İstanbul'daki sunucusunda tutulur. Yedekler de Türkiye'dedir; indirdiğimiz yedek kopyaları çevrimdışı bir bellekte saklarız, bulut depolama hizmetine yüklemeyiz.
-- **Google:** Girişi Google kendi ekranında ve kendi koşullarıyla yapar; şifrenizi görmeyiz. Google bize adınızı, e-postanızı ve hesap numaranızı bildirir. İlerlemenizi ve aramalarınızı Google'a göndermeyiz. Satış açılırsa ödeme mağazada yapılır.
+- **Google (Android'de giriş):** Girişi Google kendi ekranında ve kendi koşullarıyla yapar; şifrenizi görmeyiz. Google bize adınızı, e-postanızı ve hesap numaranızı bildirir. İlerlemenizi ve aramalarınızı Google'a göndermeyiz.
+- **Apple (iPhone'da giriş):** Girişi Apple kendi ekranında ve kendi koşullarıyla yapar; şifrenizi görmeyiz. Apple bize hesap numaranızı ve e-postanızı bildirir. Adınızı yalnız ilk girişte ve siz izin verirseniz paylaşır; o ekranda adınızı değiştirebilirsiniz. "E-postamı Gizle"yi seçerseniz gerçek adresinizi görmeyiz, Apple'ın size özel oluşturduğu adresi alırız. İlerlemenizi ve aramalarınızı Apple'a göndermeyiz.
 - **Çeviri servisi (Translated S.r.l. – MyMemory):** yalnız sözlükte bulunamayan arama metni. Ayrıntısı aşağıda.
 - Yasal zorunluluk hâlinde yetkili kurumlar.
 

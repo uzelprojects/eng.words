@@ -1,6 +1,6 @@
 # Kullanım Koşulları
 
-> Sürüm: 2026-12-28 · Yürürlük: 28 Aralık 2026
+> Sürüm: 2026-12-31 · Yürürlük: 31 Aralık 2026
 
 ## 1. Taraflar ve kapsam
 Bu koşullar, eng.words uygulamasını sunan Emirhan ÜZEL ("biz") ile uygulamayı kullanan kişi ("siz") arasındadır. Giriş ekranındaki onay kutusunu işaretleyerek bu koşulları kabul edersiniz.
@@ -12,8 +12,10 @@ eng.words, İngilizce–Türkçe sözlük ve kelime çalışma uygulamasıdır. 
 - **Yan hizmetler;** hesap ve giriş, kayıtlarınızın sunucuda saklanması ve cihazlarınız arasında eşitlenmesi, sözlük güncellemeleri ve otomatik çeviridir. Bunlar asıl hizmete eklenen ücretsiz hizmetlerdir, onun parçası değildir ve 8. maddeye tabidir.
 
 ## 3. Hesap
-- Giriş, internet bağlantısıyla ve Google hesabıyla yapılır; iPhone sürümünde Apple hesabı da kullanılabilir.
-- Hesabınızı birden çok cihazınızda kullanabilirsiniz. Hesap kişiseldir; başkasına devredilemez.
+- Giriş internet bağlantısıyla yapılır: Android'de Google, iPhone'da Apple hesabıyla.
+- Google ve Apple ile açılan hesaplar, e-postaları aynı olsa da ayrı hesaplardır; birleştirilmez. Android ile iPhone arasında geçerseniz ilerlemeniz yeni hesaba taşınmaz.
+- Hesabınızı, aynı giriş yöntemini kullanan birden çok cihazınızda kullanabilirsiniz. Hesap kişiseldir; başkasına devredilemez.
+- Sunucu kapasitesi dolarsa yeni üyelik alımını geçici olarak durdurabiliriz. Bu, açılmış hesapları etkilemez.
 - 18 yaşından küçükseniz uygulamayı velinizin veya vasinizin izniyle kullanabilirsiniz. Satın alma için veli veya vasi onayı gerekir.
 
 ## 4. Freemium, kısıtlı ve kısıtsız kullanım
